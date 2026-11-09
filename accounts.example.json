@@ -1,0 +1,23 @@
+[
+  {
+    "id": "acc-1",
+    "name": "kbelludoo",
+    "enabled": true,
+    "credentials": {
+      "email": "user@example.com",
+      "password": "senha",
+      "sessionCookie": "",
+      "token": "seu_token_jwt_aqui",
+      "origin": "https://pokeidle.io"
+    },
+    "settings": {
+      "huntTarget": "",
+      "autoHunt": true,
+      "autoSell": true,
+      "autoHeal": true,
+      "autoDaily": true,
+      "autoCatch": false,
+      "lure": 2
+    }
+  }
+]
